@@ -36,4 +36,3 @@ En Ajustes → Letras, "Estilo de letras Spicy" alterna entre ese estilo y el cl
 1. Compila la variante `prodRelease` (siempre en el mismo PC, para conservar la firma).
 2. Crea en GitHub un lanzamiento con la etiqueta `v1.0.0-beta.1` (o la que toque).
 3. Adjunta el APK, por ejemplo `Syncro-v1.0.0-beta.1.apk`.
-
