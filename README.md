@@ -1,38 +1,103 @@
 # Syncro
 
-Reproductor de música para Android con letras palabra por palabra, creado por **TF Studios**.
+**Feel every beat.**
 
-Syncro está construido sobre **[KuroMusic](https://github.com/KiritoAPT2/KuroMusic)** de KiritoAPT2 (GPLv3): su motor de
-YouTube Music, su reproductor, su crossfade con dos reproductores, su ecualizador y el resto de su base.
-Las letras palabra por palabra y su estilo vienen de **Spicy Lyrics Mobile** (AGPLv3).
+Syncro is an Android music player developed by **TF Studios**, focused on music playback, synchronized word-by-word lyrics, and a customizable listening experience.
 
-## Qué cambia respecto a KuroMusic
+> **Current version:** `1.0.0-beta.1`  
+> **Status:** Public Beta  
+> **Platform:** Android
 
-- Marca, nombre y paquete propios (`com.syncro.music`).
-- Actualizaciones desde los lanzamientos de [SyncroTF/Syncro](https://github.com/SyncroTF/Syncro).
-- Modos de rendimiento y ajuste automático según el teléfono.
-- Sin donaciones, sin Cast y sin barra de volumen en el reproductor.
+---
 
-## Licencia
+## Features
 
-El código de KuroMusic se distribuye bajo GPLv3 (ver `LICENSE`). Al sumarse código de Spicy Lyrics Mobile (AGPLv3), el conjunto se
-publica bajo AGPLv3; ambas licencias lo permiten (GPLv3 §13). Conserva los avisos de autor de cada archivo.
+- **Word-by-word lyrics** — Follow lyrics in real time.
+- **YouTube Music integration** — Music discovery and playback powered by KuroMusic's underlying engine.
+- **Audio experience** — Built-in equalizer and crossfade playback.
+- **Performance modes** — Adjustable settings to suit different devices.
+- **Automatic updates** — Check for new versions through GitHub Releases.
+- **Spicy Lyrics integration** — Alternative lyric styling and synchronization.
 
+*Features may change during beta development.*
 
-## Letras de Spicy Lyrics
+## Download
 
-Spicy Lyrics es la fuente preferida de letras. Para activarla, escribe tu clave publicable en la app
-(Ajustes → Letras → "API Key de Spicy Lyrics") o ponla en `local.properties` (o variable de entorno):
+Get the latest version from the official GitHub Releases page.
 
-    SPICY_LYRICS_CLIENT_KEY=sl_pk_...
+**[Download Syncro](https://github.com/SyncroTF/Syncro/releases/latest)**
 
-Sin clave, la fuente se desactiva sola y las demás siguen funcionando. No subas tu clave al repositorio.
+Available APK builds:
 
-El renderer de Spicy Lyrics Mobile está copiado en `app/src/main/java/com/tx24/spicyplayer/lyrics/spicy`.
-En Ajustes → Letras, "Estilo de letras Spicy" alterna entre ese estilo y el clásico.
+- `arm64-v8a` — Most modern Android devices.
+- `armeabi-v7a` — Compatible with supported 32-bit ARM devices.
+- `x86_64` — Compatible x86-64 Android devices.
+- Universal APK — General compatibility build.
 
-## Publicar una versión
+## Installation
 
-1. Compila la variante `prodRelease` (siempre en el mismo PC, para conservar la firma).
-2. Crea en GitHub un lanzamiento con la etiqueta `v1.0.0-beta.1` (o la que toque).
-3. Adjunta el APK, por ejemplo `Syncro-v1.0.0-beta.1.apk`.
+1. Download the APK compatible with your device.
+2. Open the downloaded file.
+3. Allow installation when Android requests permission.
+4. Complete the installation and open Syncro.
+
+> Syncro is currently in beta. Bugs, unexpected behavior, and incomplete features may occur.
+
+## Building from source
+
+### Requirements
+
+- Android Studio
+- JDK compatible with the project's Gradle configuration
+- Android SDK
+- Git
+
+### Build
+
+Clone the repository:
+
+```bash
+git clone https://github.com/SyncroTF/Syncro.git
+cd Syncro
+```
+
+Build the production release:
+
+**Windows:**
+```powershell
+.\gradlew.bat assembleProdRelease
+```
+
+**Linux / macOS:**
+```bash
+./gradlew assembleProdRelease
+```
+
+Configure any required local properties and signing credentials separately. Never commit private signing keys or passwords.
+
+## Credits & Acknowledgements
+
+Syncro builds upon existing open-source projects:
+
+- **[KuroMusic](https://github.com/KiritoAPT2/KuroMusic)** — Music playback foundation and YouTube Music integration.
+- **Spicy Lyrics Mobile** — Word-by-word lyrics rendering and styling.
+
+We appreciate the developers and contributors behind these projects.
+
+## Contributing
+
+Contributions, bug reports, and suggestions are welcome.
+
+If you find a bug or have an idea to improve Syncro, please open an issue in this repository.
+
+## License
+
+Syncro incorporates code from projects distributed under GPLv3 and AGPLv3.
+
+See the included license files and third-party notices for the applicable terms.
+
+---
+
+**Developed by TF Studios**
+
+[GitHub Repository](https://github.com/SyncroTF/Syncro) · [Releases](https://github.com/SyncroTF/Syncro/releases) · [Issues](https://github.com/SyncroTF/Syncro/issues)
